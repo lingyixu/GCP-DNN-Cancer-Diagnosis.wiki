@@ -1,1 +1,1 @@
-Welcome to the GCP-Keras-Deep-Learning wiki!
+Welcome to the GCP-DNN-Cancer-Diagnosis wiki!
