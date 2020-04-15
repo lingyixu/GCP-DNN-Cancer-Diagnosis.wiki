@@ -41,7 +41,7 @@ _ps. Not necessary if running locally, but Kubernetes require service account in
   > docker image ls    
   
   Output should resemble:
-  ![image](https://user-images.githubusercontent.com/35391238/75697928-c68bb980-5c7b-11ea-95f4-50c153285f07.png)
+  ![image](https://user-images.githubusercontent.com/35391238/79369851-a2c8be00-7f1f-11ea-9c29-d00c1b53b3ac.png)
 
 * Create the deployment server, i.e. send the YAML file to Kubernetes.
   > kubectl apply -f deployment.yaml
